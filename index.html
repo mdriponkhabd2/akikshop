@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cash On Delivery Order</title>
+
+<style>
+body {
+  font-family: Arial;
+  background: #f4f4f4;
+  padding: 20px;
+}
+
+form {
+  background: white;
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+button {
+  background: green;
+  color: white;
+  padding: 12px;
+  border: none;
+  width: 100%;
+  margin-top: 15px;
+  font-size: 16px;
+}
+</style>
+
+</head>
+<body>
+
+<h2 style="text-align:center;">Place COD Order</h2>
+
+<form action="https://formsubmit.co/YOUR_EMAIL@gmail.com" method="POST">
+
+<input type="hidden" name="_subject" value="New COD Order">
+
+<input type="text" name="name" placeholder="Full Name" required>
+
+<input type="text" name="phone" placeholder="Mobile Number" required>
+
+<textarea name="address" placeholder="Delivery Address" required></textarea>
+
+<input type="text" name="product" placeholder="Product Name">
+
+<input type="number" name="quantity" placeholder="Quantity">
+
+<button type="submit">Confirm Order (Cash On Delivery)</button>
+
+</form>
+
+</body>
+</html>
